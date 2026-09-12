@@ -13,13 +13,14 @@
 
 ---
 
-<h1 align="center">PredKlebAMR_v2</h1>
+<h1 align="center">PredKlebAMR_v2</h1> 
+A Hybrid Decentralized Metagenomic Framework for Same-Day Prediction of Meropenem-resistant Klebsiella pneumoniae.
 
 ------
 
 ## 🎀 Overview
 
-**PredKlebAMR_v2** is an end-to-end diagnostic pipeline that pairs an **Edge Node** (a local edge-computing pipeline) with a **Cloud Node** (a cloud-hosted machine learning (ML) framework). The Cloud Node has previously been developed as [PredKlebAMR-v1](https://github.com/JimmySmilez/PredKlebAMR-v1) .
+**PredKlebAMR_v2** is an end-to-end diagnostic pipeline that pairs an **Edge Node** (a local edge-computing pipeline) with a **Cloud Node** (a cloud-hosted machine learning (ML) framework). The Cloud Node has previously been developed as [PredKlebAMR-v1](https://github.com/omicscodeathon/predklebamr) .
 
 ### 💢 Key Features:
 *   **Input**: Raw sputum/saliva metagenomic reads directly from an **Oxford Nanopore** sequencer.
