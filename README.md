@@ -1,2 +1,27 @@
-# PredKlebAMR-v2
-A Hybrid Decentralized Metagenomic Framework for Same-Day Prediction of Meropenem-resistant Klebsiella pneumoniae.
+<div align="center">
+  <!-- Project Logo -->
+  <img src="figures/project_logo.png" alt="Project Logo" width="800"><br><br>
+
+  <!-- Badges Row -->
+  <a href="https://www.gnu.org/software/bash/"><img src="https://img.shields.io/badge/BASH-SCRIPTING-2B3539?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Bash"></a>
+  <a href="https://www.r-project.org/"><img src="https://img.shields.io/badge/R-4.2%2B-1E88E5?style=for-the-badge&logo=R&logoColor=white" alt="R Version"></a>
+  <a href="https://docs.conda.io/en/latest/"><img src="https://img.shields.io/badge/CONDA-MINICONDA-3EB049?style=for-the-badge&logo=anaconda&logoColor=white" alt="Conda"></a>
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/PYTHON-3.12%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"></a>
+  <a href="#hash"><img src="https://img.shields.io/badge/Machine_Learning-gray?style=for-the-badge" alt="Machine Learning"></a>
+  <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge" alt="License: MIT"></a>
+</div>
+
+---
+
+<h1 align="center">PredKlebAMR_v2</h1>
+
+------
+
+## 🎀 Overview
+
+**PredKlebAMR_v2** is an end-to-end diagnostic pipeline that pairs an **Edge Node** (a local edge-computing pipeline) with a **Cloud Node** (a cloud-hosted machine learning (ML) framework). The Cloud Node has previously been developed as [PredKlebAMR-v1](https://github.com/JimmySmilez/PredKlebAMR-v1) .
+
+### 💢 Key Features:
+*   **Input**: Raw sputum/saliva metagenomic reads directly from an **Oxford Nanopore** sequencer.
+*   **Output**: High-accuracy phenotypic predictions of meropenem-resistance in *Klebsiella pneumoniae* genomes.
+*   **Execution Time**: Fully optimized to complete execution within an **8-to-10 hour** runtime window.
