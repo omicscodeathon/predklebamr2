@@ -1,2 +1,2 @@
-# predklebamr2
-An Improved Predictive Pipeline for Antimicrobial Resistance in Klebsiella pneumoniae using Machine Learning
+# PredKlebAMR-v2
+A Hybrid Decentralized Metagenomic Framework for Same-Day Prediction of Meropenem-resistant Klebsiella pneumoniae.
