@@ -28,6 +28,6 @@ A Hybrid Decentralized Metagenomic Framework for Same-Day Prediction of Meropene
 *   **Execution Time**: Fully optimized to complete execution within an **1-to-2 hour** runtime window.
 
 ## 🔄 Workflow
-![workflow](https://github.com/JimmySmilez/PredKlebAMR_v2/blob/8905b0cb66c6d26229ed8f73e61ff6a5ab86dca7/figures/GitHub.png)
+![workflow](https://github.com/omicscodeathon/predklebamr2/blob/d103797422fc882f0a79429b68a410205e50870c/figures/GitHub%20Workflow.png)
 
 ---
