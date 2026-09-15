@@ -25,4 +25,9 @@ A Hybrid Decentralized Metagenomic Framework for Same-Day Prediction of Meropene
 ### 💢 Key Features:
 *   **Input**: Raw sputum/saliva metagenomic reads directly from an **Oxford Nanopore** sequencer.
 *   **Output**: High-accuracy phenotypic predictions of meropenem-resistance in *Klebsiella pneumoniae* genomes.
-*   **Execution Time**: Fully optimized to complete execution within an **8-to-10 hour** runtime window.
+*   **Execution Time**: Fully optimized to complete execution within an **1-to-2 hour** runtime window.
+
+## 🔄 Workflow
+![workflow](https://github.com/JimmySmilez/PredKlebAMR_v2/blob/8905b0cb66c6d26229ed8f73e61ff6a5ab86dca7/figures/GitHub.png)
+
+---
