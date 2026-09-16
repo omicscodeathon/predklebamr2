@@ -85,10 +85,12 @@ To run PredKlebAMR-v2 script manually from any terminal (Command-Line Interface)
 git clone https://github.com/omicscodeathon/predklebamr2.git
 cd scripts
 ```
-2. **Conda Environment**
+2. **Conda Environment:**
 Ensure you have [Miniconda](https://www.anaconda.com/docs/getting-started/miniconda/main) installed.
 3. **Run the Pipeline**
+
 The master script dynamically handles environment creation & activation, multi-step pipeline execution, and Cloud Node (web dashboard) launching.
+
 Execute the pipeline on your clinical sequence file, for example:
 ```bash
 chmod +x edge_node.sh
