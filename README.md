@@ -23,7 +23,7 @@
 
 ------
 ## 📋 Table of Content
-* [Overview](#overview)
+* [Overview](#-overview)
 * [Workflow](#workflow)
 * [Pipeline Architecture](#pipeline-architecture)
 * [System Requirements](#system-requirements)
