@@ -79,15 +79,15 @@ Choose the launch method suited to your environment:
 
 
 ### Option C: Run Locally on CLI
-To run PredKlebAMR-v2 script manually from any terminal (Command_Line Interface) without using Docker or the Application: 
-**1. Clone the Repository**
+To run PredKlebAMR-v2 script manually from any terminal (Command-Line Interface) without using Docker or the Application: 
+1. **Clone the Repository**
 ```bash
 git clone https://github.com/omicscodeathon/predklebamr2.git
 cd scripts
 ```
-**2. Conda Environment**
+2. **Conda Environment**
 Ensure you have [Miniconda](https://www.anaconda.com/docs/getting-started/miniconda/main) installed.
-**3. Run the Pipeline**
+3. **Run the Pipeline**
 The master script dynamically handles environment creation & activation, multi-step pipeline execution, and Cloud Node (web dashboard) launching.
 Execute the pipeline on your clinical sequence file, for example:
 ```bash
