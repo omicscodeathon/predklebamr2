@@ -49,4 +49,14 @@ The Edge Node standardizes five (5) sequential computational phases locally on y
 - **OS:** Linux (Ubuntu recommended), macOS, or Windows (via WSL2).
 - **Software:** Docker Desktop (must be running prior to starting the application).
 - **Browser:** Modern browser (Chrome, Firefox, or Edge). For WSL2 users, wslu is recommended for automatic browser launching.
+
+## ⚙️Installation & Setup
+1. **Install Docker Desktop:** Download and install Docker Desktop for your operating system:
+    * [Docker for Windows](https://docs.docker.com/desktop/setup/install/windows-install/)
+    * [Docker for Mac](https://docs.docker.com/desktop/setup/install/mac-install/)
+    * [Docker for Linux](https://docs.docker.com/desktop/setup/install/linux/)
+2. **Start Docker Desktop** and wait until the status indicator in the bottom corner turns green (Engine running).
+3. **Download PredKlebAMR:** Clone or download this repository to your local computer:
+      ```bash
+      git clone   
 ---
