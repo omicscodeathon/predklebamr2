@@ -27,7 +27,7 @@
 * [Workflow](#-workflow)
 * [Pipeline Architecture](#-pipeline-architecture)
 * [System Requirements](#-system-requirements)
-* [Pipeline Usage](#-pipeline-(software)-usage)
+* [Pipeline Usage](#pipeline-usage)
 * [Installation & Setup](#-installation-&-setup-for-the-application)
 * [Quick Start Launch Guides](#quick-start-launch-guides)
 
@@ -58,7 +58,7 @@ The Edge Node standardizes five (5) sequential computational phases locally on y
 - **Software:** Docker Desktop (must be running prior to starting the application).
 - **Browser:** Modern browser (Chrome, Firefox, or Edge). For WSL2 users, wslu is recommended for automatic browser launching.
 
-## 👨🏽‍💻Pipeline (Software) Usage
+## 👨🏽‍💻Pipeline Usage
 PredKlebAMR-v2 offers users two (2) options:
 1. An **Application** (Interactive Dashboard), where users simply click and upload their metagenomic files (raw fastq).
 2. A Command-line interface, where users can run the pipeline locally on their PCs via the master (bash) script.
