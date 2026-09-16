@@ -34,6 +34,13 @@ A Hybrid Decentralized Metagenomic Framework for Same-Day Prediction of Meropene
 ## 🔄 Workflow
 ![workflow](https://github.com/omicscodeathon/predklebamr2/blob/d103797422fc882f0a79429b68a410205e50870c/figures/GitHub%20Workflow.png)
 
+## 🛠️ Pipeline Architecture
+The Edge Node standardizes five (5) sequential computational phases locally on your hardware:
+**1. Quality Control:** Filters low-accuracy or short reads via ``chopper. 
+**2. Host Depletion:** Minimizes host background by aligning and stripping human DNA reads with minimap2 and samtools.
+**3. Adaptive Sub-Sampling:** Normalizes sequencing depth to the validated Limit of Detection (LoD) using seqtk.
+**4. Taxonomic Extraction:** Isolates target pathogen reads (Klebsiella pneumoniae, TaxID 573) using Kraken2.
+**5. Pathogen Assembly:** Assembles high-fidelity contigs locally via Raven without exposing raw patient data.
 
 ## 💻 System Requirements 
 - **RAM:** Minimum 16 GB recommended.
