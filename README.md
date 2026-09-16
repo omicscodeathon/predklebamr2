@@ -8,7 +8,13 @@
   <a href="https://docs.conda.io/en/latest/"><img src="https://img.shields.io/badge/CONDA-MINICONDA-3EB049?style=for-the-badge&logo=anaconda&logoColor=white" alt="Conda"></a>
   <a href="https://www.python.org/"><img src="https://img.shields.io/badge/PYTHON-3.12%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"></a>
   <a href="#hash"><img src="https://img.shields.io/badge/Machine_Learning-gray?style=for-the-badge" alt="Machine Learning"></a>
-  <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge" alt="License: MIT"></a>
+  <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge" alt="License: MIT"></a> 
+
+[![Docker Automated build](https://img.shields.io/badge/docker-ready-blue.svg?logo=docker)](https://www.docker.com/)
+[![R Shiny](https://img.shields.io/badge/Shiny-v1.8+-brightgreen.svg?logo=R)](https://shiny.posit.co/)
+[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)](#quick-start-launch-guides)
+[![License: MIT](https://img.shields.io/badge/License-MIT-gold.svg)](LICENSE)
+
 </div>
 
 ---
