@@ -50,7 +50,12 @@ The Edge Node standardizes five (5) sequential computational phases locally on y
 - **Software:** Docker Desktop (must be running prior to starting the application).
 - **Browser:** Modern browser (Chrome, Firefox, or Edge). For WSL2 users, wslu is recommended for automatic browser launching.
 
-## ⚙️Installation & Setup
+## 👨🏽‍💻Pipeline (Software) Usage
+PredKlebAMR-v2 offers users two (2) options:
+1. An **Application** (Interactive Dashboard), where users simply click and upload their metagenomic files (raw fastq).
+2. A Command-line interface, where users can run the pipeline locally on their PCs via the master (bash) script.
+
+## ⚙️Installation & Setup for the Application
 1. **Install Docker Desktop:** Download and install Docker Desktop for your operating system:
     * [Docker for Windows](https://docs.docker.com/desktop/setup/install/windows-install/)
     * [Docker for Mac](https://docs.docker.com/desktop/setup/install/mac-install/)
@@ -75,7 +80,7 @@ Choose the launch method suited to your environment:
 
 
 
-#### 🖥️ Using the Application for Options A, B or C
+#### 🖥️ Using the Application 
 1. **Upload Input Data:** Select or drag and drop your raw Nanopore sequencing read file (`.fastq`, `.fq`, or `.fastq.gz`) into the **Metagenome Input field**.
 2. **Start Analysis:** Click the gold **START EDGE NODE PIPELINE** button.
 3. **Monitor Live Status:**
