@@ -66,10 +66,16 @@ Choose the launch method suited to your environment:
 ### Option A: Windows (One-Click) 
 
 
+
 ### Option B: macOS (One-Click) 
 
 
-#### 🖥️ Using the Application for Options A or B
+
+### Option C: Run the Application on Windows without Docker (One-Click)
+
+
+
+#### 🖥️ Using the Application for Options A, B or C
 1. **Upload Input Data:** Select or drag and drop your raw Nanopore sequencing read file (`.fastq`, `.fq`, or `.fastq.gz`) into the **Metagenome Input field**.
 2. **Start Analysis:** Click the gold **START EDGE NODE PIPELINE** button.
 3. **Monitor Live Status:**
@@ -78,7 +84,7 @@ Choose the launch method suited to your environment:
 4. **Assembly Handoff:** Once assembly finishes, the output FASTA is automatically staged for the downstream prediction engine.
 
 
-### Option C: Run Locally on CLI
+### Option D: Run Locally on CLI
 To run PredKlebAMR-v2 script manually from any terminal (Command-Line Interface) without using Docker or the Application: 
 1. **Clone the Repository**
 ```bash
