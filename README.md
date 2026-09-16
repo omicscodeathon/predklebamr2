@@ -34,4 +34,11 @@ A Hybrid Decentralized Metagenomic Framework for Same-Day Prediction of Meropene
 ## 🔄 Workflow
 ![workflow](https://github.com/omicscodeathon/predklebamr2/blob/d103797422fc882f0a79429b68a410205e50870c/figures/GitHub%20Workflow.png)
 
+
+## 💻 System Requirements 
+- **RAM:** Minimum 16 GB recommended.
+- **Disk Space:** At least 15 GB of free drive space.
+- **OS:** Linux (Ubuntu recommended), macOS, or Windows (via WSL2).
+- **Software:** Docker Desktop (must be running prior to starting the application).
+- **Browser:** Modern browser (Chrome, Firefox, or Edge). For WSL2 users, wslu is recommended for automatic browser launching.
 ---
