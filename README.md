@@ -93,6 +93,7 @@ cd scripts
 ```
 2. **Conda Environment:**
 Ensure you have [Miniconda](https://www.anaconda.com/docs/getting-started/miniconda/main) installed.
+
 3. **Run the Pipeline**
 
 The master script dynamically handles environment creation & activation, multi-step pipeline execution, and Cloud Node (web dashboard) launching.
