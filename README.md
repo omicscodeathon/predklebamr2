@@ -69,7 +69,31 @@ Choose the launch method suited to your environment:
 ### Option B: macOS (One-Click) 
 
 
+#### 🖥️ Using the Application for Options A or B
+1. **Upload Input Data:** Select or drag and drop your raw Nanopore sequencing read file (`.fastq`, `.fq`, or `.fastq.gz`) into the **Metagenome Input field**.
+2. **Start Analysis:** Click the gold **START EDGE NODE PIPELINE** button.
+3. **Monitor Live Status:**
+   * **The Execution Monitor** displays real-time progress percentages across QC, depletion, extraction, and assembly.
+   * Switch to the **Live Terminal Console** tab to view standard log outputs directly.
+4. **Assembly Handoff:** Once assembly finishes, the output FASTA is automatically staged for the downstream prediction engine.
+
+
 ### Option C: Run Locally on CLI
-To run PredKlebAMR-v2 script manually from any terminal (Command_Line Interface) without using Docker:
+To run PredKlebAMR-v2 script manually from any terminal (Command_Line Interface) without using Docker or the Application: 
+**1. Clone the Repository**
+```bash
+git clone https://github.com/omicscodeathon/predklebamr2.git
+cd scripts
+```
+**2. Conda Environment**
+Ensure you have [Miniconda](https://www.anaconda.com/docs/getting-started/miniconda/main) installed.
+**3. Run the Pipeline**
+The master script dynamically handles environment creation & activation, multi-step pipeline execution, and Cloud Node (web dashboard) launching.
+Execute the pipeline on your clinical sequence file, for example:
+```bash
+chmod +x edge_node.sh
+./edge_node.sh  ERR2868205.fastq.gz
+```
+Upon successful assembly, your default browser will open automatically to the PredKlebAMR Dashboard to evaluate the output assembly.
 
 ---
