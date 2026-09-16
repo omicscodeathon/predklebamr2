@@ -54,9 +54,22 @@ The Edge Node standardizes five (5) sequential computational phases locally on y
 1. **Install Docker Desktop:** Download and install Docker Desktop for your operating system:
     * [Docker for Windows](https://docs.docker.com/desktop/setup/install/windows-install/)
     * [Docker for Mac](https://docs.docker.com/desktop/setup/install/mac-install/)
-    * [Docker for Linux](https://docs.docker.com/desktop/setup/install/linux/)
 2. **Start Docker Desktop** and wait until the status indicator in the bottom corner turns green (Engine running).
-3. **Download PredKlebAMR:** Clone or download this repository to your local computer:
+3. **Download PredKlebAMR-v2:** Clone or download this repository to your local computer:
       ```bash
-      git clone   
+      git clone https://github.com/omicscodeathon/predklebamr2.git
+      cd PredKlebAMR-v2
+
+## 🚀Quick Start Launch Guides
+Choose the launch method suited to your environment:
+
+### Option A: Windows (One-Click) 
+
+
+### Option B: macOS (One-Click) 
+
+
+### Option C: Run Locally on CLI
+To run PredKlebAMR-v2 script manually from any terminal (Command_Line Interface) without using Docker:
+
 ---
