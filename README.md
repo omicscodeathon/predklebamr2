@@ -18,7 +18,7 @@
 ---
 
 <h1 align="center">PredKlebAMR_v2</h1> 
-align="center">A Hybrid Decentralized Metagenomic Framework for Same-Day Prediction of Meropenem-resistant Klebsiella pneumoniae.<
+A Hybrid Decentralized Metagenomic Framework for Same-Day Prediction of Meropenem-resistant Klebsiella pneumoniae.
 
 ------
 
@@ -36,11 +36,11 @@ align="center">A Hybrid Decentralized Metagenomic Framework for Same-Day Predict
 
 ## 🛠️ Pipeline Architecture
 The Edge Node standardizes five (5) sequential computational phases locally on your hardware:
-**1.**  **Quality Control:** Filters low-accuracy or short reads via ``chopper. 
-**2.**  **Host Depletion:** Minimizes host background by aligning and stripping human DNA reads with minimap2 and samtools.
-**3**.  **Adaptive Sub-Sampling:** Normalizes sequencing depth to the validated Limit of Detection (LoD) using seqtk.
-**4.**  **Taxonomic Extraction:** Isolates target pathogen reads (*Klebsiella pneumoniae*, TaxID 573) using Kraken2.
-**5.**  **Pathogen Assembly:** Assembles high-fidelity contigs locally via Raven without exposing raw patient data.
+1.  **Quality Control:** Filters low-accuracy or short reads via ``chopper. 
+2.  **Host Depletion:** Minimizes host background by aligning and stripping human DNA reads with minimap2 and samtools.
+3.  **Adaptive Sub-Sampling:** Normalizes sequencing depth to the validated Limit of Detection (LoD) using seqtk.
+4.  **Taxonomic Extraction:** Isolates target pathogen reads (*Klebsiella pneumoniae*, TaxID 573) using Kraken2.
+5.  **Pathogen Assembly:** Assembles high-fidelity contigs locally via Raven without exposing raw patient data.
 
 ## 💻 System Requirements 
 - **RAM:** Minimum 16 GB recommended.
