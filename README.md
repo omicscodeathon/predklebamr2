@@ -37,7 +37,7 @@
 
   
 ## 🎀 Overview
-**PredKlebAMR_v2** is an end-to-end diagnostic pipeline that pairs an **Edge Node** (a local edge-computing pipeline) with a **Cloud Node** (a cloud-hosted machine learning (ML) framework). The Cloud Node has previously been developed as [PredKlebAMR-v1](https://github.com/omicscodeathon/predklebamr) .
+**PredKlebAMR_v2** is an end-to-end diagnostic pipeline that pairs an **Edge Node** (a local edge-computing pipeline) with a **Cloud Node** (a cloud-hosted machine learning (ML) framework). The Cloud Node has previously been developed as [PredKlebAMR-v1](https://github.com/omicscodeathon/predklebamr).
   
   ### 💢 Key Features:
 *   **Input**: Raw sputum/saliva metagenomic reads directly from an **Oxford Nanopore** sequencer.
@@ -57,6 +57,7 @@ The Edge Node standardizes five (5) sequential computational phases locally on y
 4.  **Taxonomic Extraction:** Isolates target pathogen reads (*Klebsiella pneumoniae*, TaxID 573) using `Kraken2`.
 5.  **Pathogen Assembly:** Assembles high-fidelity contigs locally via `Raven` without exposing raw patient data.
 
+
 ## 💻 System Requirements 
 - **RAM:** Minimum 16 GB recommended.
 - **Disk Space:** At least 15 GB of free drive space.
@@ -64,10 +65,12 @@ The Edge Node standardizes five (5) sequential computational phases locally on y
 - **Software:** Docker Desktop (must be running prior to starting the application).
 - **Browser:** Modern browser (Chrome, Firefox, or Edge). For WSL2 users, wslu is recommended for automatic browser launching.
 
+
 ## 👨🏽‍💻Pipeline Usage
 PredKlebAMR-v2 offers users two (2) options:
 1. An **Application** (Interactive Dashboard), where users simply click and upload their metagenomic files (raw fastq).
 2. A Command-line interface, where users can run the pipeline locally on their PCs via the master (bash) script.
+
 
 ## ⚙️Installation & Setup for the Application
 1. **Install Docker Desktop:** Download and install Docker Desktop for your operating system:
@@ -78,6 +81,7 @@ PredKlebAMR-v2 offers users two (2) options:
       ```bash
       git clone https://github.com/omicscodeathon/predklebamr2.git
       cd PredKlebAMR/PredKlebAMR-v2_Pipeline_(Docker)
+
 
 ## 🚀Quick Start Launch Guides
 Choose the launch method suited to your environment:
@@ -100,7 +104,7 @@ Choose the launch method suited to your environment:
       ```
 3. Double-click `launch_predklebamr.bat`. 
 
-* ### 🖥️ Using the Application 
+  ### 🖥️ Using the Application 
 1. **Upload Input Data:** Select or drag and drop your raw Nanopore sequencing read file (`.fastq`, `.fq`, or `.fastq.gz`) into the **Metagenome Input field**.
 2. **Start Analysis:** Click the gold **START EDGE NODE PIPELINE** button.
 3. **Monitor Live Status:**
@@ -129,11 +133,13 @@ chmod +x edge_node.sh
 ```
 Upon successful assembly, your default browser will open automatically to the PredKlebAMR Dashboard to evaluate the output assembly.
 
+
 ## 📚Citations
 If you use this tool, please acknowledge the foundational resources:
 - insert
 - insert
 - insert
+
 
 ## 🤝Acknowledgement
 This project was supported by:
@@ -141,11 +147,14 @@ This project was supported by:
 - African Society for Bioinformatics and Computational Biology (ASBCB) https://www.asbcb.org
 - National Institutes of Health (NIH) Office of Data Science Strategy (ODSS) https://datascience.nih.gov/about/odss 
 
+
 ## ⚖️License
 This project is open-source and available under the [MIT License](https://github.com/omicscodeathon/predklebamr2?tab=MIT-1-ov-file#readme).
 
+
 ## 📞Contact
 For questions, contributions, or collaborations, please open an [issue](https://github.com/omicscodeathon/predklebamr2/issues) or contact the project lead at [James Mordecai](https://github.com/JimmySmilez) or the project co-lead at [Abiola Babajide](https://github.com/3880132)
+
 
 ## Team
 1. [James Mordecai](https://github.com/JimmySmilez) - **Microbiology | Bioinformatics** - *Microbial Bioinformatician, Bash scripter, Statistical (R) analyst, Bio-illustrator, Writer* - **King Fahd University of Petroleum and Minerals (KFUPM), Saudi Arabia**
