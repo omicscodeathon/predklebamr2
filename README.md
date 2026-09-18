@@ -27,7 +27,7 @@
 * [Pipeline Architecture](#-pipeline-architecture)
 * [System Requirements](#-system-requirements)
 * [Pipeline Usage](#pipeline-usage)
-* [Installation & Setup](#installation-&-setup)
+* [Installation & Setup](#installation-&-setup-for-the-application)
 * [Quick Start Launch Guides](#quick-start-launch-guides)
 * [Citations](#citations)
 * [Acknowledgement](#acknowledgement)
