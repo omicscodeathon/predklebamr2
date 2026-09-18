@@ -20,6 +20,7 @@
 
 ---
 
+
 ## 📋 Table of Content
 * [Overview](#-overview)
 * [Workflow](#-workflow)
@@ -33,16 +34,20 @@
 * [License](#-license)
 * [Contact](#-contact)
 * [Team](#-team)
+
   
 ## 🎀 Overview
 **PredKlebAMR_v2** is an end-to-end diagnostic pipeline that pairs an **Edge Node** (a local edge-computing pipeline) with a **Cloud Node** (a cloud-hosted machine learning (ML) framework). The Cloud Node has previously been developed as [PredKlebAMR-v1](https://github.com/omicscodeathon/predklebamr) .
-* ### 💢 Key Features:
+  
+  ### 💢 Key Features:
 *   **Input**: Raw sputum/saliva metagenomic reads directly from an **Oxford Nanopore** sequencer.
 *   **Output**: High-accuracy phenotypic predictions of meropenem-resistance in *Klebsiella pneumoniae* genomes.
 *   **Execution Time**: Fully optimized to complete execution within an **1-to-2 hour** runtime window.
 
+
 ## 🔄 Workflow
 ![workflow](https://github.com/omicscodeathon/predklebamr2/blob/d103797422fc882f0a79429b68a410205e50870c/figures/GitHub%20Workflow.png)
+
 
 ## 🛠️ Pipeline Architecture
 The Edge Node standardizes five (5) sequential computational phases locally on your hardware:
