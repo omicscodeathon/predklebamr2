@@ -89,8 +89,9 @@ Choose the launch method suited to your environment:
 
 ### Option C: Run the Application on Windows without Docker (One-Click)
 1. Navigate to the PredKlebAMR-v2 directory.
-             *   ```bash
-                 cd PredKlebAMR/PredKlebAMR_v2 ```
+      ```bash
+      cd PredKlebAMR/PredKlebAMR_v2
+      ```
 3. Double-click `launch_predklebamr.bat`. 
 
 
