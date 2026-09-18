@@ -91,7 +91,6 @@ Choose the launch method suited to your environment:
       ```
 3. Double-click `launch_predklebamr.bat`. 
 
-
 ### 🖥️ Using the Application 
 1. **Upload Input Data:** Select or drag and drop your raw Nanopore sequencing read file (`.fastq`, `.fq`, or `.fastq.gz`) into the **Metagenome Input field**.
 2. **Start Analysis:** Click the gold **START EDGE NODE PIPELINE** button.
@@ -99,7 +98,6 @@ Choose the launch method suited to your environment:
    * **The Execution Monitor** displays real-time progress percentages across QC, depletion, extraction, and assembly.
    * Switch to the **Live Terminal Console** tab to view standard log outputs directly.
 4. **Assembly Handoff:** Once assembly finishes, the output FASTA is automatically staged for the downstream prediction engine.
-
 
 ### Option D: Run Locally on CLI
 To run PredKlebAMR-v2 script manually from any terminal (Command-Line Interface) without using Docker or the Application: 
@@ -122,13 +120,11 @@ chmod +x edge_node.sh
 ```
 Upon successful assembly, your default browser will open automatically to the PredKlebAMR Dashboard to evaluate the output assembly.
 
----
 ## 📚Citations
 If you use this tool, please acknowledge the foundational resources:
 - insert
 - insert
 - insert
-
 
 ## 🤝Acknowledgement
 This project was supported by:
@@ -140,7 +136,7 @@ This project was supported by:
 This project is open-source and available under the [MIT License](https://github.com/omicscodeathon/predklebamr2?tab=MIT-1-ov-file#readme).
 
 ## 📞Contact
-For questions, contributions, or collaborations, please open an [issue](https://github.com/omicscodeathon/predkelbamr2/issues) or contact the project lead at [James Mordecai](https://github.com/JimmySmilez) or the project co-lead at [Abiola Babajide](https://github.com/3880132)
+For questions, contributions, or collaborations, please open an [issue](https://github.com/omicscodeathon/predkelbamr2/issues) [issue](https://github.com/omicscodeathon/predklebamr2/issues) or contact the project lead at [James Mordecai](https://github.com/JimmySmilez) or the project co-lead at [Abiola Babajide](https://github.com/3880132)
 
 ## Team
 1. [James Mordecai](https://github.com/JimmySmilez) - **Microbiology | Bioinformatics** - *Microbial Bioinformatician, Bash scripter, Statistical (R) analyst, Bio-illustrator, Writer* - **King Fahd University of Petroleum and Minerals (KFUPM), Saudi Arabia**
@@ -156,4 +152,4 @@ For questions, contributions, or collaborations, please open an [issue](https://
 11. j
 12. k
 13. l
-14. 6. [Olaitan I. Awe](https://github.com/laitanawe) - *Member* - **Institute of Genomic Medical Research (IGMR), United States**
+14. [Olaitan I. Awe](https://github.com/laitanawe) - *Member* - **Institute of Genomic Medical Research (IGMR), United States**
