@@ -18,7 +18,7 @@
 
 # PredKlebAMR_v2: A Hybrid Decentralized Metagenomic Framework for Same-Day Prediction of Meropenem-resistant *Klebsiella pneumoniae* in Lower Respiratory Tract Infections
 
-------
+---
 
 ## 📋 Table of Content
 * [Overview](#-overview)
@@ -36,7 +36,7 @@
   
 ## 🎀 Overview
 **PredKlebAMR_v2** is an end-to-end diagnostic pipeline that pairs an **Edge Node** (a local edge-computing pipeline) with a **Cloud Node** (a cloud-hosted machine learning (ML) framework). The Cloud Node has previously been developed as [PredKlebAMR-v1](https://github.com/omicscodeathon/predklebamr) .
-### 💢 Key Features:
+* ### 💢 Key Features:
 *   **Input**: Raw sputum/saliva metagenomic reads directly from an **Oxford Nanopore** sequencer.
 *   **Output**: High-accuracy phenotypic predictions of meropenem-resistance in *Klebsiella pneumoniae* genomes.
 *   **Execution Time**: Fully optimized to complete execution within an **1-to-2 hour** runtime window.
@@ -95,7 +95,7 @@ Choose the launch method suited to your environment:
       ```
 3. Double-click `launch_predklebamr.bat`. 
 
-### 🖥️ Using the Application 
+* ### 🖥️ Using the Application 
 1. **Upload Input Data:** Select or drag and drop your raw Nanopore sequencing read file (`.fastq`, `.fq`, or `.fastq.gz`) into the **Metagenome Input field**.
 2. **Start Analysis:** Click the gold **START EDGE NODE PIPELINE** button.
 3. **Monitor Live Status:**
@@ -137,7 +137,7 @@ This project was supported by:
 - National Institutes of Health (NIH) Office of Data Science Strategy (ODSS) https://datascience.nih.gov/about/odss 
 
 ## ⚖️License
-This project is open-source and available under the [MIT License](https://github.com/omicscodeathon/predklebamr2?tab=MIT-1-ov-file#readme).[MIT License](https://github.com/omicscodeathon/predklebamr2/tree/2dbf7bff6a3f9515027906c14c2be43543cb133f?tab=License-1-ov-file)
+This project is open-source and available under the [MIT License](https://github.com/omicscodeathon/predklebamr2?tab=MIT-1-ov-file#readme).
 
 ## 📞Contact
 For questions, contributions, or collaborations, please open an [issue](https://github.com/omicscodeathon/predklebamr2/issues) or contact the project lead at [James Mordecai](https://github.com/JimmySmilez) or the project co-lead at [Abiola Babajide](https://github.com/3880132)
