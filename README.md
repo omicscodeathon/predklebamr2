@@ -18,7 +18,7 @@
 
 <h1 align="center">PredKlebAMR_v2</h1> 
 <p align="center">
-    A Hybrid Decentralized Metagenomic Framework for Same-Day Prediction of Meropenem-resistant Klebsiella pneumoniae.
+    A Hybrid Decentralized Metagenomic Framework for Same-Day Prediction of Meropenem-resistant Klebsiella pneumoniae in Lower Respiratory Tract Infections.
   </p>
 
 ------
