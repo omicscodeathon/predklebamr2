@@ -71,21 +71,25 @@ PredKlebAMR-v2 offers users two (2) options:
 3. **Download PredKlebAMR-v2:** Clone or download this repository to your local computer:
       ```bash
       git clone https://github.com/omicscodeathon/predklebamr2.git
-      cd PredKlebAMR-v2
+      cd PredKlebAMR/PredKlebAMR-v2_Pipeline_(Docker)
 
 ## 🚀Quick Start Launch Guides
 Choose the launch method suited to your environment:
 
 ### Option A: Windows (One-Click) 
-
-
+1. Ensure Docker Desktop is active.
+2. Double-click `launch_predklebamr.bat`.
+3. Open Docker Desktop, navigate to Containers, and click the blue port link (`8080:3838`) next to `predklebamr_app`.
 
 ### Option B: macOS (One-Click) 
-
-
+1. Ensure Docker Desktop is active.
+2. Double-click `launch_predklebamr.command`.
+(Note: If prompted about permissions on first run, open Terminal once and run `chmod +x launch_predklebamr.command`).
+3. Access the dashboard via Docker Desktop or open Safari/Chrome to `http://localhost:8080`.
 
 ### Option C: Run the Application on Windows without Docker (One-Click)
-
+1. Navigate to the PredKlebAMR-v2 directory. ```bash cd PredKlebAMR_v2.
+2. Double-click `launch_predklebamr.bat`. 
 
 
 #### 🖥️ Using the Application 
