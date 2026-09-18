@@ -123,3 +123,37 @@ chmod +x edge_node.sh
 Upon successful assembly, your default browser will open automatically to the PredKlebAMR Dashboard to evaluate the output assembly.
 
 ---
+## 📚Citations
+If you use this tool, please acknowledge the foundational resources:
+- insert
+- insert
+- insert
+
+
+## 🤝Acknowledgement
+This project was supported by:
+- Institute for Genomic Medicine Research (IGMR) https://www.igmr.org
+- African Society for Bioinformatics and Computational Biology (ASBCB) https://www.asbcb.org
+- National Institutes of Health (NIH) Office of Data Science Strategy (ODSS) https://datascience.nih.gov/about/odss 
+
+## ⚖️License
+This project is open-source and available under the [MIT License](https://github.com/omicscodeathon/predklebamr2?tab=MIT-1-ov-file#readme).
+
+## 📞Contact
+For questions, contributions, or collaborations, please open an [issue](https://github.com/omicscodeathon/predkelbamr2/issues) or contact the project lead at [James Mordecai](https://github.com/JimmySmilez) or the project co-lead at [Abiola Babajide](https://github.com/3880132)
+
+## Team
+1. [James Mordecai](https://github.com/JimmySmilez) - **Microbiology | Bioinformatics** - *Microbial Bioinformatician, Bash scripter, Statistical (R) analyst, Bio-illustrator, Writer* - **King Fahd University of Petroleum and Minerals (KFUPM), Saudi Arabia**
+2. [Abiola Babajide](https://github.com/3880132) - **Microbiology | Data Science | Pharmacology** - *Writer (Manuscript, GitHub), AL & ML enthusiast* - **University of the Western Cape, South Africa**
+3. a
+4. b
+5. c
+6. d
+7. e
+8. f
+9. g
+10. h
+11. j
+12. k
+13. l
+14. 6. [Olaitan I. Awe](https://github.com/laitanawe) - *Member* - **Institute of Genomic Medical Research (IGMR), United States**
