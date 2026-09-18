@@ -19,6 +19,7 @@
 # PredKlebAMR_v2: A Hybrid Decentralized Metagenomic Framework for Same-Day Prediction of Meropenem-resistant *Klebsiella pneumoniae* in Lower Respiratory Tract Infections
 
 ------
+
 ## 📋 Table of Content
 * [Overview](#-overview)
 * [Workflow](#-workflow)
@@ -27,11 +28,14 @@
 * [Pipeline Usage](#pipeline-usage)
 * [Installation & Setup](#-installation-&-setup-for-the-application)
 * [Quick Start Launch Guides](#quick-start-launch-guides)
-
+* [Citations](#-citations)
+* [Acknowledgement](#-acknowledgement)
+* [License](#-license)
+* [Contact](#-contact)
+* [Team](#-team)
+  
 ## 🎀 Overview
-
 **PredKlebAMR_v2** is an end-to-end diagnostic pipeline that pairs an **Edge Node** (a local edge-computing pipeline) with a **Cloud Node** (a cloud-hosted machine learning (ML) framework). The Cloud Node has previously been developed as [PredKlebAMR-v1](https://github.com/omicscodeathon/predklebamr) .
-
 ### 💢 Key Features:
 *   **Input**: Raw sputum/saliva metagenomic reads directly from an **Oxford Nanopore** sequencer.
 *   **Output**: High-accuracy phenotypic predictions of meropenem-resistance in *Klebsiella pneumoniae* genomes.
@@ -136,7 +140,7 @@ This project was supported by:
 This project is open-source and available under the [MIT License](https://github.com/omicscodeathon/predklebamr2?tab=MIT-1-ov-file#readme).
 
 ## 📞Contact
-For questions, contributions, or collaborations, please open an [issue](https://github.com/omicscodeathon/predkelbamr2/issues) [issue](https://github.com/omicscodeathon/predklebamr2/issues) or contact the project lead at [James Mordecai](https://github.com/JimmySmilez) or the project co-lead at [Abiola Babajide](https://github.com/3880132)
+For questions, contributions, or collaborations, please open an [issue](https://github.com/omicscodeathon/predklebamr2/issues) or contact the project lead at [James Mordecai](https://github.com/JimmySmilez) or the project co-lead at [Abiola Babajide](https://github.com/3880132)
 
 ## Team
 1. [James Mordecai](https://github.com/JimmySmilez) - **Microbiology | Bioinformatics** - *Microbial Bioinformatician, Bash scripter, Statistical (R) analyst, Bio-illustrator, Writer* - **King Fahd University of Petroleum and Minerals (KFUPM), Saudi Arabia**
