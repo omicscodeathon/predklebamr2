@@ -29,17 +29,17 @@
 * [Pipeline Usage](#pipeline-usage)
 * [Installation & Setup](#-installation-&-setup-for-the-application)
 * [Quick Start Launch Guides](#quick-start-launch-guides)
-* [Citations](#-citations)
-* [Acknowledgement](#-acknowledgement)
-* [License](#-license)
-* [Contact](#-contact)
-* [Team](#-team)
+* [Citations](#citations)
+* [Acknowledgement](#acknowledgement)
+* [License](#license)
+* [Contact](#contact)
+* [Team](#team)
 
   
 ## 🎀 Overview
 **PredKlebAMR_v2** is an end-to-end diagnostic pipeline that pairs an **Edge Node** (a local edge-computing pipeline) with a **Cloud Node** (a cloud-hosted machine learning (ML) framework). The Cloud Node has previously been developed as [PredKlebAMR-v1](https://github.com/omicscodeathon/predklebamr).
   
-  ### 💢 Key Features:
+#### 💢 Key Features:
 *   **Input**: Raw sputum/saliva metagenomic reads directly from an **Oxford Nanopore** sequencer.
 *   **Output**: High-accuracy phenotypic predictions of meropenem-resistance in *Klebsiella pneumoniae* genomes.
 *   **Execution Time**: Fully optimized to complete execution within an **1-to-2 hour** runtime window.
@@ -104,7 +104,7 @@ Choose the launch method suited to your environment:
       ```
 3. Double-click `launch_predklebamr.bat`. 
 
-  ### 🖥️ Using the Application 
+#### 🖥️ Using the Application 
 1. **Upload Input Data:** Select or drag and drop your raw Nanopore sequencing read file (`.fastq`, `.fq`, or `.fastq.gz`) into the **Metagenome Input field**.
 2. **Start Analysis:** Click the gold **START EDGE NODE PIPELINE** button.
 3. **Monitor Live Status:**
