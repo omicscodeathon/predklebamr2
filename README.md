@@ -24,14 +24,14 @@
 ## 📋 Table of Content
 * [Overview](#-overview)
 * [Workflow](#-workflow)
-* [Pipeline Architecture](#pipeline-architecture)
+* [Pipeline Architecture](#-pipeline-architecture)
 * [System Requirements](#-system-requirements)
-* [Pipeline Usage](#-pipeline-usage)
-* [Installation & Setup](#-installation-&-setup)
+* [Pipeline Usage](#pipeline-usage)
+* [Installation & Setup](#installation-&-setup)
 * [Quick Start Launch Guides](#quick-start-launch-guides)
 * [Citations](#citations)
 * [Acknowledgement](#acknowledgement)
-* [License](#-license)
+* [License](#license)
 * [Contact](#contact)
 * [Team](#team)
 
