@@ -84,13 +84,13 @@ Choose the launch method suited to your environment:
 ### Option B: macOS (One-Click) 
 1. Ensure Docker Desktop is active.
 2. Double-click `launch_predklebamr.command`.
-         (Note: If prompted about permissions on first run, open Terminal once and run `chmod +x launch_predklebamr.command`).
+      * (Note: If prompted about permissions on first run, open Terminal once and run `chmod +x launch_predklebamr.command`).
 3. Access the dashboard via Docker Desktop or open Safari/Chrome to `http://localhost:8080`.
 
 ### Option C: Run the Application on Windows without Docker (One-Click)
 1. Navigate to the PredKlebAMR-v2 directory.
-                ```bash
-                cd PredKlebAMR/PredKlebAMR_v2.
+             *   ```bash
+                 cd PredKlebAMR/PredKlebAMR_v2.
 3. Double-click `launch_predklebamr.bat`. 
 
 
