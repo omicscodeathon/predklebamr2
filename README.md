@@ -137,7 +137,7 @@ This project was supported by:
 - National Institutes of Health (NIH) Office of Data Science Strategy (ODSS) https://datascience.nih.gov/about/odss 
 
 ## ⚖️License
-This project is open-source and available under the [MIT License](https://github.com/omicscodeathon/predklebamr2?tab=MIT-1-ov-file#readme).
+This project is open-source and available under the [MIT License](https://github.com/omicscodeathon/predklebamr2?tab=MIT-1-ov-file#readme).[MIT License](https://github.com/omicscodeathon/predklebamr2/tree/2dbf7bff6a3f9515027906c14c2be43543cb133f?tab=License-1-ov-file)
 
 ## 📞Contact
 For questions, contributions, or collaborations, please open an [issue](https://github.com/omicscodeathon/predklebamr2/issues) or contact the project lead at [James Mordecai](https://github.com/JimmySmilez) or the project co-lead at [Abiola Babajide](https://github.com/3880132)
