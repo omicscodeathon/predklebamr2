@@ -104,7 +104,7 @@ Choose the launch method suited to your environment:
       ```
 3. Double-click `launch_predklebamr.bat`. 
 
-#### 🖥️ Using the Application 
+### 🖥️ Using the Application 
 1. **Upload Input Data:** Select or drag and drop your raw Nanopore sequencing read file (`.fastq`, `.fq`, or `.fastq.gz`) into the **Metagenome Input field**.
 2. **Start Analysis:** Click the gold **START EDGE NODE PIPELINE** button.
 3. **Monitor Live Status:**
