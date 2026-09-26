@@ -1,4 +1,4 @@
-# summarize_full_resources.R: Analyze Full-Scale Metagenome Resource Usage
+# Analyze Full-Scale Metagenome Resource Usage
 
 library(readr)
 library(dplyr)
