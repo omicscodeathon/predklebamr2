@@ -1,5 +1,5 @@
 #!/bin/bash
-# resource_allocation.sh: Full-Scale Metagenome Resource Profiling Suite (Storage-Optimized)
+# Full-Scale Metagenome Resource Profiling 
 
 set -e
 
@@ -72,7 +72,7 @@ profile_stage() {
 }
 
 echo "=========================================================="
-echo "📊 Storage-Optimized Metagenome Profiling Suite 📊"
+echo "📊 Storage-Optimized Metagenome Profiling Script 📊"
 echo "=========================================================="
 
 SRA_IDS=(
@@ -117,7 +117,7 @@ for sra_id in "${SRA_IDS[@]}"; do
         bash -c "minimap2 -t $THREADS -ax map-ont --split-prefix '$OUTPUT_DIR/tmp_idx' ./pipeline_resources/human_ref.mmi '$OUTPUT_DIR/tmp_qc.fastq' | samtools fastq -f 4 - > '$OUTPUT_DIR/tmp_dehosted.fastq'"
         
     # -------------------------------------------------------------------------
-    # 📊 Host Contamination Calculation (bc replaced with awk)
+    # 📊 Host Contamination Calculation 
     # -------------------------------------------------------------------------
     HOST_CSV="$OUTPUT_DIR/host_contamination_summary.csv"
     if [ ! -f "$HOST_CSV" ]; then
