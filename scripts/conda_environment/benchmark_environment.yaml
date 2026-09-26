@@ -1,0 +1,13 @@
+name: metaflye_benchmark
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python
+  - time=1.9
+  - minimap2
+  - samtools
+  - flye
+  - quast
+  
