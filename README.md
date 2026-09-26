@@ -80,7 +80,7 @@ PredKlebAMR-v2 offers users two (2) options:
 3. **Download PredKlebAMR-v2:** Clone or download this repository to your local computer:
       ```bash
       git clone https://github.com/omicscodeathon/predklebamr2.git
-      cd PredKlebAMR/PredKlebAMR-v2_Pipeline_(Docker)
+      cd PredKlebAMR/PredKlebAMR-v2_pipeline_(Docker)
 
 
 ## 🚀Quick Start Launch Guides
@@ -100,7 +100,7 @@ Choose the launch method suited to your environment:
 ### Option C: Run the Application on Windows without Docker (One-Click)
 1. Navigate to the PredKlebAMR-v2 directory.
       ```bash
-      cd PredKlebAMR/PredKlebAMR_v2
+      cd PredKlebAMR/PredKlebAMR_v2_pipeline
       ```
 3. Double-click `launch_predklebamr.bat`. 
 
@@ -117,7 +117,7 @@ To run PredKlebAMR-v2 script manually from any terminal (Command-Line Interface)
 1. **Clone the Repository**
 ```bash
 git clone https://github.com/omicscodeathon/predklebamr2.git
-cd scripts
+cd scripts/bash_scripts
 ```
 2. **Conda Environment:**
 Ensure you have [Miniconda](https://www.anaconda.com/docs/getting-started/miniconda/main) installed.
