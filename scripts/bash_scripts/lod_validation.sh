@@ -1,5 +1,5 @@
 #!/bin/bash
-# benchmark.sh: Sequential Storage-Safe Validation Suite (Crash-Proof Edition)
+# Sequential LoD Validation Script
 
 set -e
 
@@ -16,10 +16,10 @@ if [ ! -f "$METRICS_CSV" ]; then
 fi
 
 echo "=========================================================="
-echo "📊 Running Sequential Storage-Safe Validation Suite 📊"
+echo "📊 Running LoD Script 📊"
 echo "=========================================================="
 
-# List of your target SRA/ENA accessions
+# List of target SRA/ENA accessions
 SRA_IDS=(
     "ERR14716545" "SRR18531814" "SRR18531813" "SRR18531802" "SRR31787174"
     "SRR31787175" "SRR31787176" "SRR36981249" "SRR36981191" "SRR36981192"
@@ -60,7 +60,7 @@ for sra_id in "${SRA_IDS[@]}"; do
         cat "$SUBSET_FASTQ" | chopper -q 10 -l 500 > "$OUTPUT_DIR/tmp_qc.fastq" || true
         QC_DURATION=$((SECONDS - START_TIME))
         
-        # 3. Host Depletion (minimap2 + samtools with --split-prefix fix)
+        # 3. Host Depletion (minimap2 + samtools)
         START_TIME=$SECONDS
         minimap2 -t "$THREADS" -ax map-ont --split-prefix "$OUTPUT_DIR/tmp_idx" ./pipeline_resources/human_ref.mmi "$OUTPUT_DIR/tmp_qc.fastq" | \
         samtools fastq -f 4 - > "$OUTPUT_DIR/tmp_dehosted.fastq"
