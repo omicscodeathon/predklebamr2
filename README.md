@@ -159,15 +159,13 @@ For questions, contributions, or collaborations, please open an [issue](https://
 ## Team
 1. [James Mordecai](https://github.com/JimmySmilez) - **Microbiology | Bioinformatics** - *Microbial Bioinformatician, Bash scripter, Statistical (R) analyst, Bio-illustrator, Writer* - **King Fahd University of Petroleum and Minerals (KFUPM), Saudi Arabia**
 2. [Abiola Babajide](https://github.com/3880132) - **Microbiology | Data Science | Pharmacology** - *Writer (Manuscript, GitHub), AL & ML enthusiast* - **University of the Western Cape, South Africa**
-3. a
-4. b
-5. c
-6. d
-7. e
-8. f
-9. g
-10. h
-11. j
-12. k
-13. l
-14. [Olaitan I. Awe](https://github.com/laitanawe) - *Member* - **Institute of Genomic Medical Research (IGMR), United States**
+3. [Chijoke Christopher Uhegwu]() - Member - **Bioinformatics and Genomics Research Unit, Genomac Institute, Ogbomoso, Nigeria**
+4. [Agness Wallace Tsegula]() - *Member* - **Department of Health Systems and Policy, School of Global and Public Health, Kamuzu University of Health Sciences, Blantyre, Malawi**
+5. [Soufiana Traore]() - *Member* - **African Center of Excellence in Bioinformatics and Data Science (ACE-B), University of Sciences, Techniques, and Technologies of Bamako, Mali**
+6. [Edgar Sungwacha]() - *Member* - **School of Biomedical Sciences, College of Health Sciences, Jomo Kenyatta University of Agriculture and Technology (JKUAT), Kenya**
+7. [Yasmine Machreki]() - *Member* - **Laboratory of Analysis, Treatment and Valorization of Environmental Pollutants and Products. Faculty of Pharmacy of Monastir, Tunisia**
+8. [Emmanuel Gyamerah]() - *Member* - **University of Ghana Medical Centre Ltd. Accra, Ghana**
+9. [Shuaib Usman Karuma]() - *Member* - **Department of Medical Biochemistry, College of Health Science, University of Abuja, Nigeria**
+10. [Dorothy Atieno Odindo]() - *Member* - **Kenya Medical Research Institute, Nairobi, Kenya**
+11. [Kafilat T. Salvador-Oke]() - *Member* - **Antimicrobial Research Unit, Pharmaceutical Sciences Department, School of Health Sciences, University of KwaZulu-Natal, South Africa**
+12. [Olaitan I. Awe](https://github.com/laitanawe) - *Member* - **Institute of Genomic Medical Research (IGMR), United States**
