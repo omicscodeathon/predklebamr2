@@ -136,7 +136,7 @@ Upon successful assembly, your default browser will open automatically to the Pr
 
 ## 📚Citations
 If you use this tool, please acknowledge the foundational resources:
-- insert
+- Babajide, A.A., Mordecai, J., Gyasi, K. et al. PredKlebAMR: A machine learning framework prioritizing sensitivity in Klebsiella pneumoniae resistance profiling. Sci Rep (2026). https://doi.org/10.1038/s41598-026-74806-8
 - insert
 - insert
 
