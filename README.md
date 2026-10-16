@@ -159,12 +159,11 @@ For questions, contributions, or collaborations, please open an [issue](https://
 ## Team
 1. [James Mordecai](https://github.com/JimmySmilez) - **Microbiology | Bioinformatics** - *Microbial Bioinformatician, Bash scripter, Statistical (R) analyst, Bio-illustrator, Writer* - **King Fahd University of Petroleum and Minerals (KFUPM), Saudi Arabia**
 2. [Abiola Babajide](https://github.com/3880132) - **Microbiology | Data Science | Pharmacology** - *Writer (Manuscript, GitHub), AL & ML enthusiast* - **University of the Western Cape, South Africa**
-3. [Chijoke Christopher Uhegwu](https://github.com/chijiokeuhegwu) - Member - **Bioinformatics and Genomics Research Unit, Genomac Institute, Ogbomoso, Nigeria**
-4. [Agness Wallace Tsegula](https://github.com/agnesstsegula) - *Member* - **Department of Health Systems and Policy, School of Global and Public Health, Kamuzu University of Health Sciences, Blantyre, Malawi**
+3. [Chijioke Christopher Uhegwu](https://github.com/chijiokeuhegwu) - Member - **Bioinformatics and Genomics Research Unit, Genomac Institute, Ogbomoso, Nigeria**
+4. [Kafilat T. Salvador-Oke](https://github.com/Kafilat1) - *Member* - **Antimicrobial Research Unit, Pharmaceutical Sciences Department, School of Health Sciences, University of KwaZulu-Natal, South Africa**
 5. [Soufiana Traore](https://github.com/soufiana102) - *Member* - **African Center of Excellence in Bioinformatics and Data Science (ACE-B), University of Sciences, Techniques, and Technologies of Bamako, Mali**
 6. [Edgar Sungwacha](https://github.com/Edgarmarburg) - *Member* - **School of Biomedical Sciences, College of Health Sciences, Jomo Kenyatta University of Agriculture and Technology (JKUAT), Kenya**
 7. [Yasmine Machreki](https://github.com/machrekiyasmine-hash) - *Member* - **Laboratory of Analysis, Treatment and Valorization of Environmental Pollutants and Products. Faculty of Pharmacy of Monastir, Tunisia**
 8. [Emmanuel Gyamerah](https://github.com/Surgeonnuel) - *Member* - **University of Ghana Medical Centre Ltd. Accra, Ghana**
 9. [Shuaib Usman Karuma](https://github.com/Web3Biochemist) - *Member* - **Department of Medical Biochemistry, College of Health Science, University of Abuja, Nigeria**
-10. [Kafilat T. Salvador-Oke](https://github.com/Kafilat1) - *Member* - **Antimicrobial Research Unit, Pharmaceutical Sciences Department, School of Health Sciences, University of KwaZulu-Natal, South Africa**
-11. [Olaitan I. Awe](https://github.com/laitanawe) - *Member* - **Institute of Genomic Medical Research (IGMR), United States**
+10. [Olaitan I. Awe](https://github.com/laitanawe) - *Member* - **Institute of Genomic Medical Research (IGMR), United States**
