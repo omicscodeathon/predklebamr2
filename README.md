@@ -141,7 +141,7 @@ Upon successful assembly, your default browser will open automatically to the Pr
 
 ## 📚Citations
 If you use this tool, please acknowledge the foundational resources:
-- **PredKlebAMR-v1:** Babajide, A.A., Mordecai, J., Gyasi, K. et al. PredKlebAMR: A machine learning framework prioritizing sensitivity in Klebsiella pneumoniae resistance profiling. Sci Rep (2026). https://doi.org/10.1038/s41598-026-74806-8
+- **PredKlebAMR-v1:** Babajide, A.A., Mordecai, J., Gyasi, K. et al. "PredKlebAMR: A machine learning framework prioritizing sensitivity in Klebsiella pneumoniae resistance profiling." Sci Rep (2026). https://doi.org/10.1038/s41598-026-74806-8
 - **Kleborate:** Lam MMC, et al. (2021). "A genomic surveillance framework and tool for Klebsiella pneumoniae and its complex." Nature Communications, 12(1).
 - **Ranger:** Wright MN, Ziegler A. (2017). "ranger: A Fast Implementation of Random Forests." Journal of Statistical Software, 77(1).
 
