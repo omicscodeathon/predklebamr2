@@ -114,6 +114,7 @@ Choose the launch method suited to your environment:
 
 ### 🖲️ App Demo:
 A four-minute demonstration showing how to use the tool: 
+
 https://github.com/user-attachments/assets/e5ec93f8-2565-46c7-a47b-ce72aaacab72
 
 ### Option D: Run Locally on CLI
