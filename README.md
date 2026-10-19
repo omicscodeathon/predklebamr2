@@ -112,6 +112,12 @@ Choose the launch method suited to your environment:
    * Switch to the **Live Terminal Console** tab to view standard log outputs directly.
 4. **Assembly Handoff:** Once assembly finishes, the output FASTA is automatically staged for the downstream prediction engine.
 
+### 🖲️ App Demo:
+A four-minute demonstration showing how to use the tool: 
+
+
+
+
 ### Option D: Run Locally on CLI
 To run PredKlebAMR-v2 script manually from any terminal (Command-Line Interface) without using Docker or the Application: 
 1. **Clone the Repository**
