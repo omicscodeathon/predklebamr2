@@ -1,0 +1,16 @@
+#================================================================================================================#
+#-----------How to Download the Dataset-----------#
+#================================================================================================================#
+
+#....Setup a Conda Environment....#
+conda create -n download_env -c conda-forge -c bioconda sra-tools -y
+conda activate download_env  
+  
+echo "Downloading Dataset.....📥"
+Datasets=("ERR14716545" "SRR18531814" "SRR18531813" "SRR18531802" "SRR31787174" "SRR31787175" "SRR31787176" "SRR36981249" "SRR36981191" "SRR36981192")
+for accession in "${Datasets[@]}"; do 
+         echo "Downloading accession $accession" 
+         fasterq-dump "$accession" --progress --threads 8  
+done         
+
+echo "Download Complete.....✅"  
